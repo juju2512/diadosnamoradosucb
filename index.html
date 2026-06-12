@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dia dos Namorados ♥</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♥</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- CABEÇALHO FIXO -->
+<!-- O checkbox escondido controla a abertura do menu mobile via CSS puro -->
+<header class="cab">
+  <input type="checkbox" class="hbg-check" id="hbg-check" />
+  <div class="container">
+    <div class="cab-inner">
+
+      <!-- Logo: clicável, leva para o início -->
+      <a href="index.html" class="logo">
+        <span class="logo-heart">♥</span> Amor Eterno
+      </a>
+
+      <!-- Ícone hambúrguer (só aparece no mobile) -->
+      <label class="hbg-label" for="hbg-check">
+        <span></span><span></span><span></span>
+      </label>
+
+      <!-- Menu de navegação -->
+      <ul class="nav">
+        <li><a href="index.html"     class="on">Início</a></li>
+        <li><a href="historia.html"           >História</a></li>
+        <li><a href="mensagens.html"          >Mensagens</a></li>
+      </ul>
+
+    </div>
+  </div>
+</header>
+
+
+<!-- BANNER PRINCIPAL -->
+<section class="banner">
+  <div class="banner-bg"></div>
+  <div class="banner-overlay"></div>
+  <div class="banner-txt container">
+    <p class="banner-data">12 de junho</p>
+    <h1 class="banner-h1">Feliz Dia<br>dos Namorados</h1>
+    <p class="banner-sub">Para quem acredita que o amor merece ser celebrado todo dia.</p>
+    <div class="btns">
+      <a href="mensagens.html" class="btn btn-rosa">Ver mensagens</a>
+      <a href="historia.html"  class="btn btn-line">A origem da data</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- CARDS — CSS Grid: 3 colunas no desktop, 2 no tablet, 1 no celular -->
+<section class="sec sec-branco">
+  <div class="container">
+    <p class="label tc">Explore</p>
+    <h2 class="h2 tc">O que você encontra aqui</h2>
+
+    <div class="grid-3">
+
+      <article class="card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1548263594-a71ea65a8598?w=600&q=80" alt="Rosas vermelhas" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3 class="card-h3">A linguagem das flores</h3>
+          <p class="card-p">A rosa vermelha diz "eu te amo" sem precisar de nenhuma palavra.</p>
+          <a href="historia.html" class="btn btn-sm">Saiba mais →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=600&q=80" alt="Casal ao pôr do sol" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3 class="card-h3">Histórias de amor</h3>
+          <p class="card-p">Do século III até hoje, o amor atravessou fronteiras para unir pessoas.</p>
+          <a href="historia.html" class="btn btn-sm">Descobrir →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1501901609772-df0848060b33?w=600&q=80" alt="Carta de amor" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h3 class="card-h3">Mensagens do coração</h3>
+          <p class="card-p">Frases para mandar para quem você ama quando faltam as palavras certas.</p>
+          <a href="mensagens.html" class="btn btn-sm">Ver mensagens →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- CTA -->
+<section class="cta sec-rosa">
+  <div class="container">
+    <h2 class="h2">"Amar é encontrar a si mesmo em outra pessoa."</h2>
+    <p>Neste Dia dos Namorados, que cada gesto valha mais que mil palavras.</p>
+    <a href="mensagens.html" class="btn btn-rosa">Explorar mensagens</a>
+  </div>
+</section>
+
+
+<!-- RODAPÉ -->
+<footer class="rodape">
+  <div class="container">
+    <div class="rod-grid">
+      <div>
+        <p class="rod-marca">♥ Amor Eterno</p>
+        <br>Trabalho final — Eng. de Software, 1º semestre.</p>
+      </div>
+      <div class="rod-col">
+        <h4>Páginas</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="historia.html">História</a></li>
+          <li><a href="mensagens.html">Mensagens</a></li>
+        </ul>
+      </div>
+      <div class="rod-col">
+        <h4>Sobre</h4>
+        <ul>
+          <li><span>Eng. de Software – 1º sem.</span></li>
+          <li><span>Imagens: Unsplash.com</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rod-low">
+      <span>© 2026 · Feito por Julia Teixeira</span>
+      <span>12 de Junho</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
